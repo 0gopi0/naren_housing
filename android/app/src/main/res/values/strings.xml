@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Naren Estate Agencies</string>
+    <string name="site_unavailable">The website could not load. Check your connection and try again.</string>
+    <string name="try_again">Try again</string>
+    <string name="link_unavailable">No app is available to open this link.</string>
+</resources>

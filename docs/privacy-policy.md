@@ -1,52 +1,21 @@
-# Privacy policy (draft for the Play Store listing)
+# Naren Estate Agencies Android app privacy
 
-Google Play requires a public URL, reachable without login. Publish this text as a page on
-narenhousing.com (Pages → Add New → slug `app-privacy`) and use
-`https://narenhousing.com/app-privacy/` in the Play Console.
+Proposed addition to the public policy at https://narenhousing.com/privacy-policy-2/.
+Confirm the current website and third-party data practices before publishing.
 
----
+## Naren Estate Agencies Android app
 
-**Naren Housing — Privacy Policy**
+NAREN Estate Agency operates the Naren Estate Agencies Android app. The app
+displays the narenhousing.com website inside the Android WebView. The website
+uses the same forms, services, and browser storage in the app as it does on
+the web. The information we collect, how we use and share it, and how long we
+retain it are described in the sections above.
 
-Last updated: 10 November 2026
+Information entered into the website's enquiry forms is sent to the website
+when you submit it. Website cookies and other browsing data can be removed
+by clearing the Android app's storage. Links may open your phone, email,
+WhatsApp, maps, or browser app. Those services handle information according
+to their own privacy policies.
 
-Naren Real Estate Agency ("we", "us") operates the Naren Housing mobile application.
-This policy explains what the app does with your information.
-
-**Information the app reads**
-
-The app displays property listings published on narenhousing.com. It requests this public
-content over an encrypted (HTTPS) connection. No account, login or personal profile is
-required to use the app.
-
-**Information stored on your device**
-
-Properties you mark as favourites, and a copy of the most recent listings so the app can
-open offline, are stored only on your device. They are removed when you uninstall the app.
-We do not receive this data.
-
-**Information you send us**
-
-The app does not collect or transmit personal data to us automatically. If you choose to
-call, email or message us on WhatsApp from the app, your phone number and message are
-handled by your phone and by WhatsApp (or your email provider) under their own policies.
-We use what you send only to respond to your enquiry.
-
-**Analytics, advertising and third parties**
-
-The app contains no advertising, no analytics SDK and no third-party tracking. It does not
-request access to your location, contacts, camera, microphone, photos or files.
-
-**Children**
-
-The app is intended for adults looking for property and is not directed at children.
-
-**Changes**
-
-If this policy changes, the updated version will be published at this address with a new date.
-
-**Contact**
-
-Naren Real Estate Agency, Trichy, Tamil Nadu
-Phone: 7550066922
-Email: narenestagency@gmail.com
+For privacy questions or requests, contact narenestateagency@gmail.com or
+call +91 75500 66922.

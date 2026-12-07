@@ -20,14 +20,7 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - uses: subosito/flutter-action@v2
-        with:
-          channel: stable
-          cache: true
-
-      - run: flutter pub get
-      - run: flutter analyze
-      - run: flutter test
+      - run: sdkmanager "platforms;android-36"
 
       # Signs with the Play upload key when it is stored in repository secrets.
       - name: Restore upload keystore
@@ -45,21 +38,17 @@ jobs:
             echo "storeFile=upload-keystore.jks"
           } > android/key.properties
 
-      # Per-ABI APKs are small enough to share directly with a phone.
-      - run: flutter build apk --release --split-per-abi
-      - run: flutter build appbundle --release
+      - run: ./android/gradlew -p android :app:assembleRelease
+      - run: ./android/gradlew -p android :app:bundleRelease
+        if: env.KEYSTORE_BASE64 != ''
 
       - uses: actions/upload-artifact@v4
         with:
-          name: naren-housing-apk-arm64
-          path: build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
+          name: naren-estate-agencies-apk
+          path: android/app/build/outputs/apk/release/app-release.apk
 
       - uses: actions/upload-artifact@v4
+        if: env.KEYSTORE_BASE64 != ''
         with:
-          name: naren-housing-apk-armv7
-          path: build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: naren-housing-aab
-          path: build/app/outputs/bundle/release/app-release.aab
+          name: naren-estate-agencies-play-aab
+          path: android/app/build/outputs/bundle/release/app-release.aab
